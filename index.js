@@ -31,7 +31,7 @@ const LOG_LEVEL = pino({ level: 'silent' });
 
 const config = {
   prefix: '.',
-  owner: '26776544470',
+  owner: process.env.OWNER_NUMBER || '',
   botName: 'CCR BOT MD',
   version: 'v6.9',
   mode: 'public',
