@@ -31,8 +31,8 @@ const LOG_LEVEL = pino({ level: 'silent' });
 
 const config = {
   prefix: '.',
-  owner: process.env.OWNER_NUMBER || '',
-  botName: 'CCR BOT MD',
+  owner:'584249345265',
+  botName: 'BeliPug',
   version: 'v6.9',
   mode: 'public',
   thumb: 'https://telegra.ph/file/d9e3a1c4f1e1c1c1c1c1c.png'
